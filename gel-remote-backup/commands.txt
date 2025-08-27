@@ -1,0 +1,12 @@
+run the script first (gel-setup.sh)
+
+check the port too (its 5756 smthin rn)
+
+
+
+2 now run this shit to link that rmeote thing to the local codebase
+gel instance link gel-db --dsn "edgedb://edgedb:admin@139.84.177.146:5657" --tls-security insecure --trust-tls-cert --non-interactive
+
+3 then this 
+to sync the damn data and some dumb migration files ONE BY ONE THANKS GEL ABSOLUTELY LVOE THIS 
+gel project init --link --server-instance docker-new
